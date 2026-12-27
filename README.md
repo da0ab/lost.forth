@@ -1,0 +1,2 @@
+# lost.forth
+forth help
